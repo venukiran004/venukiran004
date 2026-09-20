@@ -75,8 +75,6 @@ Throughout my career, I have successfully contributed to diverse projects, showc
 
 <p align="center">
 <a href="https://www.linkedin.com/in/venukiran-sankar/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="venukiran-sankar" height="30" width="40" /></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://instagram.com/venukiran.sankar" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="venukiran.sankar" height="30" width="40" /></a>
 </p>
 
 ---
