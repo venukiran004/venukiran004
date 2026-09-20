@@ -33,27 +33,35 @@ Throughout my career, I have successfully contributed to diverse projects, showc
 <table align="center">
   <tr>
     <td><b>💻 Programming Languages</b></td>
-    <td>Python, R, HTML, CSS, C++, and C</td>
+    <td>Python, R, SQL, HTML, CSS, C++, and C</td>
+  </tr>
+  <tr>
+    <td><b>🤖 GenAI &amp; LLM Stack</b></td>
+    <td>LangChain, LangGraph, LiteLLM, RAG Pipelines, Multi-Agent Orchestration, Prompt Engineering, Function / Tool Calling, Fine-tuning</td>
+  </tr>
+  <tr>
+    <td><b>📈 LLMOps &amp; Observability</b></td>
+    <td>Langfuse (tracing &amp; evaluation), Presidio + Azure Cognitive Services (PII governance), Multi-tenant AI architecture</td>
   </tr>
   <tr>
     <td><b>📚 Libraries</b></td>
-    <td>Scikit-learn, Numpy, Pandas, Matplotlib, Seaborn, Plotly and Streamlit</td>
+    <td>Scikit-learn, TensorFlow, PyTorch, Hugging Face Transformers, OpenCV, Numpy, Pandas, Matplotlib, Seaborn, Plotly and Streamlit</td>
   </tr>
   <tr>
-    <td><b>🧩 Framework</b></td>
-    <td>Flask</td>
+    <td><b>🧩 Frameworks &amp; APIs</b></td>
+    <td>FastAPI, Pydantic v2, Flask and Streamlit</td>
   </tr>
   <tr>
     <td><b>🔧 Tools</b></td>
     <td>Jupyter, Spyder, Visual Studio Code, R Studio, Tableau, Jira, Git, Bitbucket, Source Tree</td>
   </tr>
   <tr>
-    <td><b>🗄️ Database</b></td>
-    <td>SQL</td>
+    <td><b>🗄️ Databases &amp; Vector Stores</b></td>
+    <td>SQL, PostgreSQL, MySQL, pgvector, ChromaDB and Redis</td>
   </tr>
   <tr>
     <td><b>☁️ Cloud Platforms</b></td>
-    <td>Heroku and AWS</td>
+    <td>AWS, Azure and Heroku</td>
   </tr>
   <tr>
     <td><b>⚙️ DevOps Tools</b></td>
