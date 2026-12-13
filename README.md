@@ -4,15 +4,15 @@
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=C8A24E&center=true&vCenter=true&repeat=true&width=750&lines=Production+GenAI+%7C+LLM+Platforms+%7C+RAG;Multi-Tenant+AI+Gateways+%26+Governance;7%2B+Years+Taking+AI+from+Prototype+to+Production" alt="Typing SVG" /></a>
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:c8a24e,100:0d1117&height=2" width="100%" />
 
 👋 Hi, I'm **Venukiran** — a **Data Scientist at Wipro** and a Python & AI engineer with **7+ years** of experience building and scaling production Generative AI, Machine Learning and Deep Learning systems across logistics, retail, e-commerce, manufacturing and energy.
 
 I take AI from prototype to enterprise-grade deployment: multi-tenant LLM gateways, RAG knowledge systems, PII governance and guardrails, and end-to-end LLM observability — alongside a strong base in classical ML, optimization and predictive modeling.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:c8a24e,100:0d1117&height=2" width="100%" />
 
-<h3 align="center">🚀 What I Build</h3>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=transparent&height=70&text=What%20I%20Build&fontSize=34&fontColor=c8a24e&fontAlignY=55" width="100%" alt="What I Build" /></p>
 
 <table align="center">
   <tr>
@@ -41,9 +41,9 @@ I take AI from prototype to enterprise-grade deployment: multi-tenant LLM gatewa
   </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:c8a24e,100:0d1117&height=2" width="100%" />
 
-<h3 align="center">🎯 Core Competencies</h3>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=transparent&height=70&text=Core%20Competencies&fontSize=34&fontColor=c8a24e&fontAlignY=55" width="100%" alt="Core Competencies" /></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Generative%20AI-c8a24e?style=for-the-badge&labelColor=0d1117" />
@@ -58,9 +58,9 @@ I take AI from prototype to enterprise-grade deployment: multi-tenant LLM gatewa
   <img src="https://img.shields.io/badge/MLOps-c8a24e?style=for-the-badge&labelColor=0d1117" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:c8a24e,100:0d1117&height=2" width="100%" />
 
-<h3 align="center">🛠️ Technical Expertise</h3>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=transparent&height=70&text=Technical%20Expertise&fontSize=34&fontColor=c8a24e&fontAlignY=55" width="100%" alt="Technical Expertise" /></p>
 
 <table align="center">
   <tr>
@@ -105,18 +105,18 @@ I take AI from prototype to enterprise-grade deployment: multi-tenant LLM gatewa
   </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:c8a24e,100:0d1117&height=2" width="100%" />
 
-<h3 align="center">🤝 Connect with me</h3>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=transparent&height=70&text=Connect%20with%20me&fontSize=34&fontColor=c8a24e&fontAlignY=55" width="100%" alt="Connect with me" /></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/venukiran-sankar/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-c8a24e?style=for-the-badge&logo=linkedin&logoColor=0d1117" alt="LinkedIn" /></a>
   <a href="mailto:venukiran.sankar@gmail.com"><img src="https://img.shields.io/badge/Email-c8a24e?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Email" /></a>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:c8a24e,100:0d1117&height=2" width="100%" />
 
-<h3 align="center">💻 Languages and Tools</h3>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=transparent&height=70&text=Languages%20and%20Tools&fontSize=34&fontColor=c8a24e&fontAlignY=55" width="100%" alt="Languages and Tools" /></p>
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python logo" />
